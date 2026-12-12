@@ -108,7 +108,7 @@ Full write-ups with diagrams are on my **[portfolio](https://muzammil-nawaz-khan
 
 ## 💼 Experience
 
-**Data Trainer** · SME Solutions, Inc. via Deel · Remote · *Aug 2026 – present*
+**Data Annotator** · SME Careers · Remote · *Aug 2026 – present*
 - Create and review detailed prompts and responses used to train AI models across varied topics.
 - Evaluate and rank model responses, and test models for inaccuracies and bias in their target domains.
 
